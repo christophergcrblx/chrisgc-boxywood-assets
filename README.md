@@ -1,2 +1,2 @@
 # chrisgc-boxywood-assets
-My Boxywood Assets and Images
+My BoxywoodRBLX RP Assets and Images for Google Sites
